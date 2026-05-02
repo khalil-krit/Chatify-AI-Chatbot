@@ -22,7 +22,7 @@ export const generateAIResponse = async (userMessage) => {
           content: userMessage,
         },
       ],
-      model: "llama-3.3-70b-versatile",
+      model: "llama-3.1-8b-instant",
     });
 
     const response = chatCompletion.choices[0]?.message?.content;
