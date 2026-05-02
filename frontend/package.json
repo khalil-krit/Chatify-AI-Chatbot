@@ -9,6 +9,9 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
+  "overrides": {
+    "glob": "13.0.6"
+  },
   "dependencies": {
     "axios": "^1.11.0",
     "lucide-react": "^0.542.0",
